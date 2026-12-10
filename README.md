@@ -19,5 +19,3 @@
 | Т5. Управление уязвимостями и обновлениями | [Markdown](03.T5.md) | [PowerPoint](03.T5.pptx) |
 | Т6. Восстановление данных и проверка прав | [Markdown](03.T6.md) | [PowerPoint](03.T6.pptx) |
 | Т7. Оценка свидетельств и итоговое заключение | [Markdown](03.T7.md) | [PowerPoint](03.T7.pptx) |
-
-[Образец структуры лекции Т1 на GitFlic](https://gitflic.ru/project/sorinka/abas_zad_1/blob?file=Task_3_Lecture_T1_GIS_ZhKKh.md&branch=master&mode=markdown). Из образца взят подход к навигации и проверке покрытия; содержание написано для Ubuntu.
